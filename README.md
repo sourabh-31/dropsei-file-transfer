@@ -1,8 +1,8 @@
-# Dropsei
+# 📦 Dropsei
 
 Dropsei is a simple browser app for peer-to-peer file transfers. It uses the [`secure-file-transfer`](https://www.npmjs.com/package/secure-file-transfer) package to prepare an encrypted transfer link and receive files in the browser.
 
-## Features
+## ✨ Features
 
 - Send a file by selecting it or dropping it onto the page.
 - Generate an encryption key automatically or provide your own.
@@ -12,9 +12,9 @@ Dropsei is a simple browser app for peer-to-peer file transfers. It uses the [`s
 
 The sender must keep the page open while the receiver downloads the file. Share the encryption key privately, separately from the transfer link. The browser may temporarily store transfer data while receiving and saves the file when the transfer completes.
 
-## Run locally
+## 🛠️ Run locally
 
-### Requirements
+### 📋 Requirements
 
 - Node.js compatible with the installed Vite version
 - pnpm
@@ -39,21 +39,21 @@ Run the linter with:
 pnpm lint
 ```
 
-## How to use
+## 🚀 How to use
 
-1. On the sender's device, select or drop a file into **Send files**.
-2. Copy the transfer link and send it to the receiver.
-3. Share the encryption key with the receiver through a private channel.
-4. Keep the sender page open. The receiver enters the link and key under **Receive files** and selects **Download file**.
+1. 📤 On the sender's device, select or drop a file into **Send files**.
+2. 🔗 Copy the transfer link and send it to the receiver.
+3. 🔐 Share the encryption key with the receiver through a private channel.
+4. 📥 Keep the sender page open. The receiver enters the link and key under **Receive files** and selects **Download file**.
 
-## Technology
+## 🧰 Technology
 
 Dropsei is built with React, TypeScript, Vite, and Tailwind CSS. File transfer is provided by [`secure-file-transfer`](https://www.npmjs.com/package/secure-file-transfer).
 
-## Contributing
+## 🤝 Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development and contribution guidelines.
 
-## License
+## 📄 License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
